@@ -1,0 +1,7 @@
+{
+    "address": "127.0.0.1",
+    "port": 8080,
+    "username": "client1",
+    "pub_sign_path": "pub_sign.hex",
+    "pub_enc_path": "pub_enc.hex"
+}
